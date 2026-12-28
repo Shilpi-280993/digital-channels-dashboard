@@ -1,6 +1,6 @@
 # Digital channels live dashboard
 
-Daily monitoring of 43 Punjab digital news channels: vox pops, candidate interviews, special stories and daily posts, with tone, views and engagement.
+Daily monitoring of 43 Punjab digital news channels: vox pops with the share of pro-AAP opinions, candidate interviews, special stories with feedback, and negative coverage.
 
 Live page: https://shilpi-280993.github.io/digital-channels-dashboard/
 
@@ -9,4 +9,4 @@ Live page: https://shilpi-280993.github.io/digital-channels-dashboard/
 
 New data is added once a day, each morning, for the day before.
 
-**Counting rules:** vox pops are not counted in daily posts. AAP replies to ED and CBI raids count as neutral, never as positive. Views are minimums. Vox pop feedback is written from transcripts, special story feedback from the data. Source: MediaPulse.
+**Counting rules:** only the 43 channels are counted. Special stories are sorted by format (anchor-led package, studio debate, ground report and so on). A post is negative only if it criticises AAP, the CM, a minister or the Punjab government, or shows people protesting against them; news that is only unfavourable is neutral. Source: MediaPulse.
